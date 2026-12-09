@@ -1,4 +1,6 @@
-public class Main {
+p
+    
+    ublic class Main {
     public static void main(String[] args) {
         int base = 10;
         int height = 5;
